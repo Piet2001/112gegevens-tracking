@@ -1,7 +1,7 @@
 {
   "source_json_file": "Brandweer.json",
   "source_rdw_file": "Data/Brandweer_rdw.json",
-  "rdw_not_in_source_count": 1562,
+  "rdw_not_in_source_count": 1561,
   "rdw_not_in_source_kentekens": [
     "00BBK3",
     "00BDK6",
@@ -1308,7 +1308,6 @@
     "BXGG16",
     "BXGJ35",
     "BXGR33",
-    "BXGT25",
     "BXGV77",
     "BXGZ03",
     "BXGZ19",
