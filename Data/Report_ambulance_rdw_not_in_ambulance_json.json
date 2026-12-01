@@ -1,7 +1,7 @@
 {
   "source_json_file": "Ambulance.json",
   "source_rdw_file": "Data/Ambulance_rdw.json",
-  "rdw_not_in_source_count": 831,
+  "rdw_not_in_source_count": 832,
   "rdw_not_in_source_kentekens": [
     "01JHZ6",
     "04LHS6",
@@ -532,6 +532,7 @@
     "NHJ82S",
     "NHJ83S",
     "NHJ85S",
+    "NHK63G",
     "NJ446S",
     "NP151R",
     "NP152R",
