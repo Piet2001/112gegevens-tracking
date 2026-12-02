@@ -1,5 +1,5 @@
 Report: vergelijking Ambulance.json met RDW-lijst
-RDW wel, Ambulance.json niet (832):
+RDW wel, Ambulance.json niet (833):
 01JHZ6
 04LHS6
 06KHN8
@@ -523,6 +523,7 @@ NGF87B
 NGF95B
 NGR73P
 NGR81P
+NHJ48T
 NHJ79S
 NHJ80S
 NHJ81S
