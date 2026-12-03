@@ -1,5 +1,6 @@
-Expired (47):
+Expired (51):
 01-XR-LL (14-7004): verlopen op 2026-09-17
+08-BZR-4 (06-5431): verlopen op 2026-12-03
 08-SLT-4 (01-1001): verlopen op 2026-11-08
 15-ZDS-6 (22-5003): verlopen op 2026-11-19
 18-ZDS-6 (22-5105): verlopen op 2026-11-06
@@ -13,6 +14,7 @@ Expired (47):
 7-ZLP-99 (01-2501): verlopen op 2026-11-10
 97-SLD-6 (02-7304): verlopen op 2026-11-09
 99-ZDN-7 (02-7202): verlopen op 2026-11-20
+BB-081-V (09-1863): verlopen op 2026-12-03
 BH-JX-88 (12-9032): verlopen op 2026-08-03
 BN-FH-92 (02-7567): verlopen op 2026-09-04
 BP-LV-41 (20-3161): verlopen op 2026-11-07
@@ -27,6 +29,7 @@ G-200-SP (02-129): verlopen op 2026-11-27
 G-272-TD (03-717): verlopen op 2026-12-02
 G-779-HN (20-442): verlopen op 2026-09-25
 GB-909-B (22-1981): verlopen op 2026-09-03
+J-706-XR (04-151): verlopen op 2026-12-03
 J-928-TK (09-408): verlopen op 2026-10-14
 JP-294-J (15-124): verlopen op 2026-10-12
 JX-611-N (03-8194): verlopen op 2026-09-01
@@ -38,6 +41,7 @@ PJ-663-J (04-203): verlopen op 2026-08-28
 PK-985-R (04-202): verlopen op 2026-09-19
 PS-902-N (20-122): verlopen op 2026-09-25
 PV-878-J (15-9100): verlopen op 2026-10-19
+RR-921-P (18-9506): verlopen op 2026-12-03
 RS-232-F (05-2201): verlopen op 2026-11-26
 TJ-080-D (07-121): verlopen op 2026-08-28
 TR-975-F (01-386): verlopen op 2026-10-04

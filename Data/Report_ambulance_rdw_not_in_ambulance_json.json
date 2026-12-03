@@ -1,7 +1,7 @@
 {
   "source_json_file": "Ambulance.json",
   "source_rdw_file": "Data/Ambulance_rdw.json",
-  "rdw_not_in_source_count": 833,
+  "rdw_not_in_source_count": 831,
   "rdw_not_in_source_kentekens": [
     "01JHZ6",
     "04LHS6",
@@ -61,7 +61,6 @@
     "9XBG82",
     "G015LX",
     "G016LX",
-    "G079TL",
     "G088HV",
     "G160ND",
     "G161ND",
@@ -140,7 +139,6 @@
     "GRN19R",
     "GRN20R",
     "GSJ80N",
-    "GTN19B",
     "GTS86X",
     "GTS87X",
     "GVH89B",
