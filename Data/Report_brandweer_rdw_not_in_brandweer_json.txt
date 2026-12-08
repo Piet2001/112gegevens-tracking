@@ -1,5 +1,5 @@
 Report: vergelijking Brandweer.json met RDW-lijst
-RDW wel, Brandweer.json niet (1564):
+RDW wel, Brandweer.json niet (1567):
 00BBK3
 00BDK6
 00BFV6
@@ -938,6 +938,8 @@ BF360D
 BF361D
 BF362D
 BF432B
+BF552F
+BF553F
 BF914B
 BF918B
 BF921B
@@ -1018,6 +1020,7 @@ BLZN87
 BLZT16
 BLZZ99
 BNBB14
+BNBL34
 BNGF96
 BNGS29
 BNGT43
