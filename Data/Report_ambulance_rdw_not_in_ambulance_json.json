@@ -1,7 +1,7 @@
 {
   "source_json_file": "Ambulance.json",
   "source_rdw_file": "Data/Ambulance_rdw.json",
-  "rdw_not_in_source_count": 842,
+  "rdw_not_in_source_count": 841,
   "rdw_not_in_source_kentekens": [
     "01JHZ6",
     "04LHS6",
@@ -671,7 +671,6 @@
     "SB427J",
     "SF561N",
     "SG148F",
-    "SH043B",
     "SH857S",
     "SK173S",
     "SP323K",

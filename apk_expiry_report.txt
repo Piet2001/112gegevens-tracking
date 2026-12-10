@@ -1,5 +1,6 @@
 Expired (49):
 01-XR-LL (14-7004): verlopen op 2026-09-17
+08-BZS-6 (06-5231): verlopen op 2026-12-10
 08-SLT-4 (01-1001): verlopen op 2026-11-08
 15-ZDS-6 (22-5003): verlopen op 2026-11-19
 18-ZDS-6 (22-5105): verlopen op 2026-11-06
@@ -13,7 +14,6 @@ Expired (49):
 7-ZLP-99 (01-2501): verlopen op 2026-11-10
 97-SLD-6 (02-7304): verlopen op 2026-11-09
 99-ZDN-7 (02-7202): verlopen op 2026-11-20
-BB-081-V (09-1863): verlopen op 2026-12-03
 BH-JX-88 (12-9032): verlopen op 2026-08-03
 BP-LV-41 (20-3161): verlopen op 2026-11-07
 BP-NT-13 (09-5751): verlopen op 2026-05-18
