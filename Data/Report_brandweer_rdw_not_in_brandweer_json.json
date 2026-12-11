@@ -1,7 +1,7 @@
 {
   "source_json_file": "Brandweer.json",
   "source_rdw_file": "Data/Brandweer_rdw.json",
-  "rdw_not_in_source_count": 1570,
+  "rdw_not_in_source_count": 1572,
   "rdw_not_in_source_kentekens": [
     "00BBK3",
     "00BDK6",
@@ -930,12 +930,14 @@
     "BF069B",
     "BF172B",
     "BF20XJ",
+    "BF222F",
     "BF230D",
     "BF231D",
     "BF232D",
     "BF234D",
     "BF238D",
     "BF246B",
+    "BF259F",
     "BF281F",
     "BF359D",
     "BF360D",
