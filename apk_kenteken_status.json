@@ -274,7 +274,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["01-1001"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -1244,7 +1244,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["01-2501"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -1374,7 +1374,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["01-2633"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -1560,11 +1560,11 @@
     "vaartuig": false
   },
   "57-BHX-9": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "roepnummers": ["01-2934"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -1864,7 +1864,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["01-3300"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -2144,7 +2144,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["02-0232"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -3594,7 +3594,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["02-6406"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -4334,7 +4334,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["02-7202"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -4424,7 +4424,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["02-7304"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -4754,7 +4754,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["03-8194"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -4774,7 +4774,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["03-8202"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -5540,11 +5540,11 @@
     "vaartuig": false
   },
   "V-632-JS": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "roepnummers": ["03-8905"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -6214,7 +6214,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["05-2201"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -7184,7 +7184,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["06-9371"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -7774,7 +7774,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["07-9295"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -8114,7 +8114,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["08-7331"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -8784,7 +8784,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["09-2601"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -9330,11 +9330,11 @@
     "vaartuig": false
   },
   "27-BLP-6": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "roepnummers": ["09-6634"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -10240,21 +10240,21 @@
     "vaartuig": false
   },
   "27-BLR-5": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-10-05",
     "checked": true,
     "unknown": false,
     "roepnummers": ["11-8051"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
   },
   "28-BLR-5": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "roepnummers": ["11-8052"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -10624,7 +10624,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["12-9032"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -10634,7 +10634,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["12-9033"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -10794,7 +10794,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["13-4301"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -11154,7 +11154,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["14-7004"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -11164,7 +11164,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["14-7006"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -11384,7 +11384,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["15-9100"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -11844,7 +11844,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["17-2161"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -12104,7 +12104,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["17-9099"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -13694,7 +13694,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["20-0007"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -14034,7 +14034,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["20-3161"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -14410,11 +14410,11 @@
     "vaartuig": false
   },
   "KS-219-J": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "roepnummers": ["20-9501"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -14580,11 +14580,11 @@
     "vaartuig": false
   },
   "45-BJB-3": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "roepnummers": ["21-3132"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -14884,7 +14884,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["22-1981"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -15070,11 +15070,11 @@
     "vaartuig": false
   },
   "KS-208-J": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "roepnummers": ["22-2581"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -15764,7 +15764,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["22-5003"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -16144,7 +16144,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["22-5105"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -16210,11 +16210,11 @@
     "vaartuig": false
   },
   "KL-991-G": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "roepnummers": ["22-5184"],
-    "last_check_date": "2026-05-23",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -18034,7 +18034,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["01-386"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -18054,7 +18054,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["01-202"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -18184,7 +18184,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["03-413"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -18374,7 +18374,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["07-121"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -18534,7 +18534,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["09-408"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -18884,7 +18884,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["15-124"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -19394,7 +19394,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["20-122"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -19444,7 +19444,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["20-442"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -20554,7 +20554,7 @@
     "checked": true,
     "unknown": false,
     "roepnummers": ["25-702"],
-    "last_check_date": "2026-12-14",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -22740,11 +22740,11 @@
     "vaartuig": false
   },
   "GXL-29-S": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-09-22",
     "checked": true,
     "unknown": false,
     "roepnummers": ["01-123"],
-    "last_check_date": "2026-05-30",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -23340,11 +23340,11 @@
     "vaartuig": false
   },
   "30-BLR-5": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "roepnummers": ["15-9636"],
-    "last_check_date": "2026-06-06",
+    "last_check_date": "2026-12-15",
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
@@ -24137,7 +24137,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["09-527"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "K-773-PF": {
     "expiry": "2027-01-21",
@@ -24637,7 +24637,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["25-126"],
-    "last_check_date": "2026-06-13"
+    "last_check_date": "2026-12-15"
   },
   "K-400-VZ": {
     "expiry": "2027-07-22",
@@ -24777,7 +24777,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["01-115"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "GLX-32-S": {
     "expiry": "2027-09-24",
@@ -25077,7 +25077,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["25-701"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "P-342-JF": {
     "expiry": "2027-09-03",
@@ -25170,14 +25170,14 @@
     "last_check_date": "2026-07-02"
   },
   "GXL-42-S": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["01-301"],
-    "last_check_date": "2026-07-02"
+    "last_check_date": "2026-12-15"
   },
   "JXP-03-S": {
     "expiry": "2027-02-11",
@@ -25417,7 +25417,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["02-129"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "T-356-GN": {
     "expiry": "2027-06-07",
@@ -25667,7 +25667,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["03-228"],
-    "last_check_date": "2026-12-08"
+    "last_check_date": "2026-12-15"
   },
   "2-XFB-71": {
     "expiry": "2027-12-09",
@@ -25737,7 +25737,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["03-717"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "G-479-NX": {
     "expiry": "2027-11-11",
@@ -25757,7 +25757,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["03-803"],
-    "last_check_date": "2026-12-08"
+    "last_check_date": "2026-12-15"
   },
   "HFX-71-Z": {
     "expiry": "2027-03-06",
@@ -25937,7 +25937,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["04-123"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "ZF-626-D": {
     "expiry": "2027-06-20",
@@ -26007,7 +26007,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["04-147"],
-    "last_check_date": "2026-12-08"
+    "last_check_date": "2026-12-15"
   },
   "K-252-FK": {
     "expiry": "2026-12-22",
@@ -26027,7 +26027,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["04-151"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "N-666-LR": {
     "expiry": "2027-09-02",
@@ -26047,7 +26047,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["04-154"],
-    "last_check_date": "2026-12-08"
+    "last_check_date": "2026-12-15"
   },
   "J-054-TR": {
     "expiry": "2027-08-30",
@@ -26077,7 +26077,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["04-202"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "PJ-663-J": {
     "expiry": "2026-08-28",
@@ -26087,7 +26087,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["04-203"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "6-STL-85": {
     "expiry": "2027-12-06",
@@ -26147,7 +26147,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["04-403"],
-    "last_check_date": "2026-12-08"
+    "last_check_date": "2026-12-15"
   },
   "K-452-NX": {
     "expiry": "2027-12-01",
@@ -26367,7 +26367,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["05-219"],
-    "last_check_date": "2026-12-08"
+    "last_check_date": "2026-12-15"
   },
   "H-437-GF": {
     "expiry": "2027-01-17",
@@ -26457,7 +26457,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["05-540"],
-    "last_check_date": "2026-12-08"
+    "last_check_date": "2026-12-15"
   },
   "17-SVG-2": {
     "expiry": "2027-02-24",
@@ -26760,14 +26760,14 @@
     "last_check_date": "2026-07-09"
   },
   "KK-138-N": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["20-1202"],
-    "last_check_date": "2026-07-09"
+    "last_check_date": "2026-12-15"
   },
   "12-BFJ-5": {
     "expiry": "2027-12-04",
@@ -29380,14 +29380,14 @@
     "last_check_date": "2026-08-10"
   },
   "J-405-SK": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["18-6604"],
-    "last_check_date": "2026-08-10"
+    "last_check_date": "2026-12-15"
   },
   "BS-PH-24": {
     "expiry": "2027-04-06",
@@ -29500,14 +29500,14 @@
     "last_check_date": "2026-08-10"
   },
   "KP-021-Z": {
-    "expiry": "2026-12-14",
+    "expiry": "2027-12-14",
     "checked": true,
     "unknown": false,
     "no_apk_info": false,
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["19-6695"],
-    "last_check_date": "2026-08-10"
+    "last_check_date": "2026-12-15"
   },
   "87-NPZ-1": {
     "expiry": "2027-11-09",
@@ -31377,7 +31377,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["09-5751"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "BX-LN-79": {
     "expiry": "2027-04-15",
@@ -31967,7 +31967,7 @@
     "defensie": false,
     "vaartuig": false,
     "roepnummers": ["12-1292"],
-    "last_check_date": "2026-12-14"
+    "last_check_date": "2026-12-15"
   },
   "PG-371-Z": {
     "expiry": "2027-11-20",
