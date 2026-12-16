@@ -23,6 +23,7 @@ BS-NF-93 (06-9371): verlopen op 2026-12-12
 BT-BZ-81 (08-7331): verlopen op 2026-08-21
 BX-GN-07 (17-2161): verlopen op 2026-09-08
 BX-XF-08 (01-2633): verlopen op 2026-12-14
+BZ-RB-99 (01-2031): verlopen op 2026-12-16
 G-081-DK (25-702): verlopen op 2026-09-03
 G-082-DK (25-701): verlopen op 2026-10-07
 G-200-SP (02-129): verlopen op 2026-11-27
@@ -41,7 +42,6 @@ PG-372-Z (12-1292): verlopen op 2026-11-20
 PJ-663-J (04-203): verlopen op 2026-08-28
 PS-902-N (20-122): verlopen op 2026-09-25
 PV-878-J (15-9100): verlopen op 2026-10-19
-RS-232-F (05-2201): verlopen op 2026-11-26
 TJ-080-D (07-121): verlopen op 2026-08-28
 TR-975-F (01-386): verlopen op 2026-10-04
 TZ-211-J (01-202): verlopen op 2026-11-14
