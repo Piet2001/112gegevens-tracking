@@ -1,7 +1,7 @@
 {
   "source_json_file": "Brandweer.json",
   "source_rdw_file": "Data/Brandweer_rdw.json",
-  "rdw_not_in_source_count": 1577,
+  "rdw_not_in_source_count": 1575,
   "rdw_not_in_source_kentekens": [
     "00BBK3",
     "00BDK6",
@@ -1131,7 +1131,6 @@
     "BRLS71",
     "BRND20",
     "BRNN63",
-    "BRPF41",
     "BRPF86",
     "BRPL74",
     "BRPZ42",
@@ -1540,7 +1539,6 @@
     "VH09LR",
     "VH49RH",
     "VH658P",
-    "VH72NV",
     "VHX01P",
     "VHX02P",
     "VHX98N",
