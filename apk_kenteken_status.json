@@ -19509,16 +19509,6 @@
     "defensie": false,
     "vaartuig": false
   },
-  "H-267-BN": {
-    "expiry": "2026-12-23",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": ["21-242"],
-    "last_check_date": "2026-05-23",
-    "no_apk_info": false,
-    "defensie": false,
-    "vaartuig": false
-  },
   "L-265-HV": {
     "expiry": "2027-03-10",
     "checked": true,
@@ -20536,16 +20526,6 @@
     "roepnummers": ["25-123"],
     "last_check_date": "2026-12-21",
     "no_apk_info": true,
-    "defensie": false,
-    "vaartuig": false
-  },
-  "2-TTK-46": {
-    "expiry": "2027-09-11",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": ["25-129"],
-    "last_check_date": "2026-09-12",
-    "no_apk_info": false,
     "defensie": false,
     "vaartuig": false
   },
@@ -32238,5 +32218,25 @@
     "vaartuig": false,
     "roepnummers": ["20-5092"],
     "last_check_date": "2026-09-05"
+  },
+  "JXX-12-G": {
+    "expiry": "2027-02-16",
+    "checked": true,
+    "unknown": false,
+    "no_apk_info": false,
+    "defensie": false,
+    "vaartuig": false,
+    "roepnummers": ["21-242"],
+    "last_check_date": "2026-12-21"
+  },
+  "Z-726-LS": {
+    "expiry": "2027-05-03",
+    "checked": true,
+    "unknown": false,
+    "no_apk_info": false,
+    "defensie": false,
+    "vaartuig": false,
+    "roepnummers": ["25-129"],
+    "last_check_date": "2026-12-21"
   }
 }

@@ -5409,7 +5409,7 @@
   {
     "Regio": "21",
     "Roepnummer": "21-242",
-    "Kenteken": "H-267-BN",
+    "Kenteken": "JXX-12-G",
     "Omschrijving": "Middencomplexe Ambulance",
     "Merk": "Mercedes-Benz Sprinter",
     "Locatie indien vast": "\u2019s Hertogenbosch"
@@ -6894,9 +6894,10 @@
   {
     "Regio": "25",
     "Roepnummer": "25-129",
-    "Kenteken": "2-TTK-46",
+    "Kenteken": "Z-726-LS",
     "Omschrijving": "Ambulance",
-    "Merk": "Mercedes-Benz Sprinter"
+    "Merk": "Mercedes-Benz Sprinter",
+    "Locatie indien vast": "Lelystad"
   },
   {
     "Regio": "25",
