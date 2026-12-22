@@ -1,4 +1,4 @@
-Expired (49):
+Expired (50):
 01-XR-LL (14-7004): verlopen op 2026-09-17
 08-SLT-4 (01-1001): verlopen op 2026-11-08
 15-ZDS-6 (22-5003): verlopen op 2026-11-19
@@ -40,6 +40,7 @@ K-495-NJ (04-123): verlopen op 2026-10-09
 KB-193-R (03-8202): verlopen op 2026-09-01
 L-568-NL (01-115): verlopen op 2026-06-23
 PJ-663-J (04-203): verlopen op 2026-08-28
+PK-985-R (04-202): verlopen op 2026-09-19
 PS-902-N (20-122): verlopen op 2026-09-25
 PV-878-J (15-9100): verlopen op 2026-10-19
 TJ-080-D (07-121): verlopen op 2026-08-28
@@ -49,7 +50,7 @@ VB-428-G (14-7006): verlopen op 2026-12-02
 VHG-76-X (17-9099): verlopen op 2026-10-22
 XB-239-K (07-9295): verlopen op 2026-11-03
 
-Geen APK info gevonden (123):
+Geen APK info gevonden (122):
 1-XFB-71 (03-228)
 15-SVG-Z (05-219)
 18-DMT-8 (28-6401)
@@ -157,7 +158,6 @@ PB-564-P (13-154)
 PD-127-V (24-712)
 PD-717-R (12-527)
 PK-427-R (15-117)
-PK-985-R (04-202)
 PL-557-T (13-175)
 RD-883-B (07-108)
 SZ-874-T (06-412)
