@@ -1,4 +1,4 @@
-Expired (50):
+Expired (51):
 01-XR-LL (14-7004): verlopen op 2026-09-17
 08-SLT-4 (01-1001): verlopen op 2026-11-08
 15-ZDS-6 (22-5003): verlopen op 2026-11-19
@@ -31,6 +31,7 @@ G-200-SP (02-129): verlopen op 2026-11-27
 G-272-TD (03-717): verlopen op 2026-12-02
 G-779-HN (20-442): verlopen op 2026-09-25
 GB-909-B (22-1981): verlopen op 2026-09-03
+H-270-BN (20-107): verlopen op 2026-12-23
 H-677-KJ (25-126): verlopen op 2026-12-14
 J-706-XR (04-151): verlopen op 2026-12-03
 J-928-TK (09-408): verlopen op 2026-10-14
