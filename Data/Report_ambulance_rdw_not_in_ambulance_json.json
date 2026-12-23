@@ -1,7 +1,7 @@
 {
   "source_json_file": "Ambulance.json",
   "source_rdw_file": "Data/Ambulance_rdw.json",
-  "rdw_not_in_source_count": 842,
+  "rdw_not_in_source_count": 844,
   "rdw_not_in_source_kentekens": [
     "01JHZ6",
     "04LHS6",
@@ -272,6 +272,7 @@
     "J757ZD",
     "J775DV",
     "J859LF",
+    "J867KZ",
     "J896LR",
     "J907LR",
     "J963JN",
@@ -748,6 +749,7 @@
     "X583GZ",
     "X675NK",
     "X713VT",
+    "X761NB",
     "X769JF",
     "X771JF",
     "X774JF",
