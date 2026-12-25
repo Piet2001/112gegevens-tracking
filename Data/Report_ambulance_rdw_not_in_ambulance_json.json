@@ -1,7 +1,7 @@
 {
   "source_json_file": "Ambulance.json",
   "source_rdw_file": "Data/Ambulance_rdw.json",
-  "rdw_not_in_source_count": 844,
+  "rdw_not_in_source_count": 847,
   "rdw_not_in_source_kentekens": [
     "01JHZ6",
     "04LHS6",
@@ -429,6 +429,7 @@
     "KSB48F",
     "KST59H",
     "KST60H",
+    "KTB70V",
     "KTF02T",
     "KTF97G",
     "KTV84B",
@@ -549,6 +550,8 @@
     "NKX57P",
     "NKX61P",
     "NKX62P",
+    "NKX90R",
+    "NKX91R",
     "NP151R",
     "NP152R",
     "NV602R",
