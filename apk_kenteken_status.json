@@ -20329,16 +20329,6 @@
     "defensie": false,
     "vaartuig": false
   },
-  "KV-263-G": {
-    "expiry": "2027-10-12",
-    "checked": true,
-    "unknown": false,
-    "roepnummers": ["24-137"],
-    "last_check_date": "2026-10-14",
-    "no_apk_info": false,
-    "defensie": false,
-    "vaartuig": false
-  },
   "JS-074-L": {
     "expiry": null,
     "checked": true,
@@ -26329,16 +26319,6 @@
     "roepnummers": ["05-156"],
     "last_check_date": "2026-10-14"
   },
-  "XV-417-K": {
-    "expiry": "2027-03-22",
-    "checked": true,
-    "unknown": false,
-    "no_apk_info": false,
-    "defensie": false,
-    "vaartuig": false,
-    "roepnummers": ["05-158"],
-    "last_check_date": "2026-07-07"
-  },
   "15-SVG-Z": {
     "expiry": null,
     "checked": true,
@@ -32238,5 +32218,25 @@
     "vaartuig": false,
     "roepnummers": ["25-129"],
     "last_check_date": "2026-12-21"
+  },
+  "KGX-69-G": {
+    "expiry": "2027-04-24",
+    "checked": true,
+    "unknown": false,
+    "no_apk_info": false,
+    "defensie": false,
+    "vaartuig": false,
+    "roepnummers": ["05-158"],
+    "last_check_date": "2026-12-26"
+  },
+  "GXG-91-S": {
+    "expiry": "2027-12-11",
+    "checked": true,
+    "unknown": false,
+    "no_apk_info": false,
+    "defensie": false,
+    "vaartuig": false,
+    "roepnummers": ["24-137"],
+    "last_check_date": "2026-12-26"
   }
 }
